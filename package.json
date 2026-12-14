@@ -1,6 +1,6 @@
 {
   "name": "cadviewer-testapp-react-02",
-  "version": "12.18.4",
+  "version": "12.34.2",
   "private": true,
   "license": "TMS 1.0",
   "description": "CADViewer - JavaScript CADViewer/Visual Query sample implementation for ReactJS",
